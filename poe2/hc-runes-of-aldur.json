@@ -2,18 +2,18 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Runes of Aldur",
- "fetchedAt": "2026-11-28T13:04:51.104Z",
+ "fetchedAt": "2026-11-28T20:57:47.994Z",
  "baseCurrency": "exalted",
  "rates": {
   "divine": 0.008333,
-  "chaos": 0.02857
+  "chaos": 0.006452
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "vaal": {
-   "name": "Vaal Orb",
-   "value": 4,
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 155,
    "type": "Currency"
   },
   "exalted": {
@@ -21,45 +21,30 @@
    "value": 1,
    "type": "Currency"
   },
-  "chaos": {
-   "name": "Chaos Orb",
-   "value": 35,
-   "type": "Currency"
-  },
   "divine": {
    "name": "Divine Orb",
    "value": 120,
    "type": "Currency"
   },
-  "preserved-collarbone": {
-   "name": "Preserved Collarbone",
-   "value": 120,
-   "type": "Abyss"
+  "perfect-jewellers-orb": {
+   "name": "Perfect Jeweller's Orb",
+   "value": 240,
+   "type": "Currency"
   },
-  "ancient-jawbone": {
-   "name": "Ancient Jawbone",
-   "value": 1440,
-   "type": "Abyss"
+  "gcp": {
+   "name": "Gemcutter's Prism",
+   "value": 36,
+   "type": "Currency"
   },
-  "serles-triumph": {
-   "name": "Serle's Triumph",
-   "value": 1200,
-   "type": "Runes"
-  },
-  "omen-of-light": {
-   "name": "Omen of Light",
+  "citaqualotls-thesis": {
+   "name": "Citaqualotl's Thesis",
    "value": 1080,
+   "type": "SoulCores"
+  },
+  "omen-of-whittling": {
+   "name": "Omen of Whittling",
+   "value": 1200,
    "type": "Ritual"
-  },
-  "expedition-logbook": {
-   "name": "Expedition Logbook",
-   "value": 600,
-   "type": "Expedition"
-  },
-  "liquid-verisium": {
-   "name": "Liquid Verisium",
-   "value": 46.15,
-   "type": "Verisium"
   }
  }
 }
