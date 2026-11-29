@@ -2,49 +2,59 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Runes of Aldur",
- "fetchedAt": "2026-11-29T02:08:16.121Z",
- "baseCurrency": "exalted",
+ "fetchedAt": "2026-11-29T10:29:19.535Z",
+ "baseCurrency": "divine",
  "rates": {
-  "divine": 0.008333,
-  "chaos": 0.006452
+  "exalted": 120,
+  "chaos": 6.5
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
   "chaos": {
    "name": "Chaos Orb",
-   "value": 155,
+   "value": 0.1538,
    "type": "Currency"
   },
   "divine": {
    "name": "Divine Orb",
-   "value": 120,
+   "value": 1,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
+   "value": 0.008333,
+   "type": "Currency"
+  },
+  "perfect-essence-of-sorcery": {
+   "name": "Perfect Essence of Sorcery",
+   "value": 2,
+   "type": "Essences"
+  },
+  "aldurs-saga": {
+   "name": "Aldur's Saga",
+   "value": 10,
+   "type": "Expedition"
+  },
+  "celestial-alloy": {
+   "name": "Celestial Alloy",
+   "value": 130,
+   "type": "Verisium"
+  },
+  "protective-alloy": {
+   "name": "Protective Alloy",
+   "value": 10,
+   "type": "Verisium"
+  },
+  "sovereign-alloy": {
+   "name": "Sovereign Alloy",
+   "value": 10,
+   "type": "Verisium"
+  },
+  "prismatic-alloy": {
+   "name": "Prismatic Alloy",
    "value": 1,
-   "type": "Currency"
-  },
-  "gcp": {
-   "name": "Gemcutter's Prism",
-   "value": 36,
-   "type": "Currency"
-  },
-  "citaqualotls-thesis": {
-   "name": "Citaqualotl's Thesis",
-   "value": 1080,
-   "type": "SoulCores"
-  },
-  "greater-glacial-rune": {
-   "name": "Greater Glacial Rune",
-   "value": 9,
-   "type": "Runes"
-  },
-  "rune-of-accumulation": {
-   "name": "Rune of Accumulation",
-   "value": 465,
-   "type": "Runes"
+   "type": "Verisium"
   }
  }
 }
