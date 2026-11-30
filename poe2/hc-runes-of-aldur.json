@@ -2,30 +2,14 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Runes of Aldur",
- "fetchedAt": "2026-11-29T19:18:30.511Z",
+ "fetchedAt": "2026-11-30T01:56:38.551Z",
  "baseCurrency": "divine",
  "rates": {
-  "exalted": 121,
-  "chaos": 7
+  "exalted": 120
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "chaos": {
-   "name": "Chaos Orb",
-   "value": 0.1429,
-   "type": "Currency"
-  },
-  "regal": {
-   "name": "Regal Orb",
-   "value": 0.02857,
-   "type": "Currency"
-  },
-  "scrap": {
-   "name": "Armourer's Scrap",
-   "value": 0.01429,
-   "type": "Currency"
-  },
   "divine": {
    "name": "Divine Orb",
    "value": 1,
@@ -33,38 +17,13 @@
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 0.008264,
+   "value": 0.008333,
    "type": "Currency"
   },
-  "vaal-armourers-infuser": {
-   "name": "Vaal Armourer's Infuser",
-   "value": 1.5,
+  "lesser-jewellers-orb": {
+   "name": "Lesser Jeweller's Orb",
+   "value": 0.025,
    "type": "Currency"
-  },
-  "ancient-rib": {
-   "name": "Ancient Rib",
-   "value": 10,
-   "type": "Abyss"
-  },
-  "preserved-collarbone": {
-   "name": "Preserved Collarbone",
-   "value": 1,
-   "type": "Abyss"
-  },
-  "omen-of-abyssal-echoes": {
-   "name": "Omen of Abyssal Echoes",
-   "value": 1,
-   "type": "Ritual"
-  },
-  "omen-of-light": {
-   "name": "Omen of Light",
-   "value": 12.5,
-   "type": "Ritual"
-  },
-  "breach-splinter": {
-   "name": "Breach Splinter",
-   "value": 0.01653,
-   "type": "Breach"
   }
  }
 }
