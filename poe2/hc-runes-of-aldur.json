@@ -2,37 +2,69 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Runes of Aldur",
- "fetchedAt": "2026-12-01T02:16:32.454Z",
- "baseCurrency": "chaos",
+ "fetchedAt": "2026-12-01T19:34:06.994Z",
+ "baseCurrency": "exalted",
  "rates": {
-  "divine": 0.25
+  "divine": 0.008333,
+  "chaos": 0.02083
  },
  "source": "https://poe.ninja/poe2/economy",
- "failed": [
-  {
-   "type": "Runes",
-   "error": "基準通貨が chaos と divine で異なります"
-  },
-  {
-   "type": "Verisium",
-   "error": "基準通貨が chaos と divine で異なります"
-  }
- ],
+ "failed": [],
  "items": {
+  "alch": {
+   "name": "Orb of Alchemy",
+   "value": 4.83,
+   "type": "Currency"
+  },
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 1,
+   "type": "Currency"
+  },
   "chaos": {
    "name": "Chaos Orb",
-   "value": 1,
+   "value": 48,
    "type": "Currency"
   },
   "divine": {
    "name": "Divine Orb",
-   "value": 4,
+   "value": 120,
    "type": "Currency"
   },
-  "regal": {
-   "name": "Regal Orb",
-   "value": 0.2,
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 30,
    "type": "Currency"
+  },
+  "perfect-jewellers-orb": {
+   "name": "Perfect Jeweller's Orb",
+   "value": 960,
+   "type": "Currency"
+  },
+  "preserved-collarbone": {
+   "name": "Preserved Collarbone",
+   "value": 147,
+   "type": "Abyss"
+  },
+  "preserved-rib": {
+   "name": "Preserved Rib",
+   "value": 10,
+   "type": "Abyss"
+  },
+  "omen-of-abyssal-echoes": {
+   "name": "Omen of Abyssal Echoes",
+   "value": 120,
+   "type": "Ritual"
+  },
+  "omen-of-light": {
+   "name": "Omen of Light",
+   "value": 1680,
+   "type": "Ritual"
+  },
+  "verisium": {
+   "name": "Verisium",
+   "value": 0.01714,
+   "type": "Verisium"
   }
  }
 }
