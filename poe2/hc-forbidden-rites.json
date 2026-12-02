@@ -2,33 +2,18 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Forbidden Rites",
- "fetchedAt": "2026-12-01T19:34:06.994Z",
+ "fetchedAt": "2026-12-02T16:12:51.620Z",
  "baseCurrency": "divine",
  "rates": {
-  "exalted": 430.1,
-  "chaos": 14.43
+  "exalted": 524,
+  "chaos": 19.5
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "alch": {
-   "name": "Orb of Alchemy",
-   "value": 0.003333,
-   "type": "Currency"
-  },
-  "exalted": {
-   "name": "Exalted Orb",
-   "value": 0.002325,
-   "type": "Currency"
-  },
-  "annul": {
-   "name": "Orb of Annulment",
-   "value": 0.7647,
-   "type": "Currency"
-  },
   "architects-orb": {
    "name": "Architect's Orb",
-   "value": 3,
+   "value": 4,
    "type": "Currency"
   },
   "divine": {
@@ -38,42 +23,42 @@
   },
   "artificers": {
    "name": "Artificer's Orb",
-   "value": 0.09091,
+   "value": 0.007634,
+   "type": "Currency"
+  },
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 0.001908,
    "type": "Currency"
   },
   "chaos": {
    "name": "Chaos Orb",
-   "value": 0.06929,
+   "value": 0.05129,
    "type": "Currency"
   },
-  "chance": {
-   "name": "Orb of Chance",
-   "value": 0.3465,
+  "alch": {
+   "name": "Orb of Alchemy",
+   "value": 0.003157,
+   "type": "Currency"
+  },
+  "etcher": {
+   "name": "Arcanist's Etcher",
+   "value": 0.007634,
    "type": "Currency"
   },
   "regal": {
    "name": "Regal Orb",
-   "value": 0.01289,
+   "value": 0.01026,
    "type": "Currency"
   },
-  "scrap": {
-   "name": "Armourer's Scrap",
-   "value": 0.02,
+  "cryptic-key": {
+   "name": "Cryptic Key",
+   "value": 0.1667,
    "type": "Currency"
   },
-  "fracturing-orb": {
-   "name": "Fracturing Orb",
-   "value": 10,
-   "type": "Currency"
-  },
-  "hinekoras-lock": {
-   "name": "Hinekora's Lock",
-   "value": 608,
-   "type": "Currency"
-  },
-  "perfect-chaos-orb": {
-   "name": "Perfect Chaos Orb",
-   "value": 5,
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 0.5238,
    "type": "Currency"
   },
   "perfect-exalted-orb": {
@@ -83,22 +68,32 @@
   },
   "perfect-jewellers-orb": {
    "name": "Perfect Jeweller's Orb",
-   "value": 3.48,
+   "value": 2,
    "type": "Currency"
   },
-  "etcher": {
-   "name": "Arcanist's Etcher",
-   "value": 0.009299,
+  "perfect-regal-orb": {
+   "name": "Perfect Regal Orb",
+   "value": 0.3333,
+   "type": "Currency"
+  },
+  "scrap": {
+   "name": "Armourer's Scrap",
+   "value": 0.0105,
    "type": "Currency"
   },
   "lesser-jewellers-orb": {
    "name": "Lesser Jeweller's Orb",
-   "value": 0.00465,
+   "value": 0.003817,
    "type": "Currency"
   },
   "gcp": {
    "name": "Gemcutter's Prism",
-   "value": 0.1207,
+   "value": 0.125,
+   "type": "Currency"
+  },
+  "greater-chaos-orb": {
+   "name": "Greater Chaos Orb",
+   "value": 0.1,
    "type": "Currency"
   },
   "greater-exalted-orb": {
@@ -108,77 +103,92 @@
   },
   "greater-jewellers-orb": {
    "name": "Greater Jeweller's Orb",
-   "value": 0.6236,
+   "value": 0.07729,
+   "type": "Currency"
+  },
+  "perfect-orb-of-augmentation": {
+   "name": "Perfect Orb of Augmentation",
+   "value": 0.25,
    "type": "Currency"
   },
   "transmute": {
    "name": "Orb of Transmutation",
-   "value": 0.00009299,
-   "type": "Currency"
-  },
-  "vaal-armourers-infuser": {
-   "name": "Vaal Armourer's Infuser",
-   "value": 0.4,
+   "value": 0.05,
    "type": "Currency"
   },
   "vaal": {
    "name": "Vaal Orb",
-   "value": 0.06929,
+   "value": 0.05129,
    "type": "Currency"
   },
   "whetstone": {
    "name": "Blacksmith's Whetstone",
-   "value": 0.02815,
+   "value": 0.02174,
    "type": "Currency"
+  },
+  "breachlord-sac": {
+   "name": "Breachlord Sac",
+   "value": 6,
+   "type": "Fragments"
+  },
+  "ancient-crisis-fragment": {
+   "name": "Ancient Crisis Fragment",
+   "value": 1,
+   "type": "Fragments"
+  },
+  "faded-crisis-fragment": {
+   "name": "Faded Crisis Fragment",
+   "value": 2.5,
+   "type": "Fragments"
+  },
+  "origin-cradle": {
+   "name": "Origin Cradle",
+   "value": 3,
+   "type": "Fragments"
+  },
+  "origin-spark": {
+   "name": "Origin Spark",
+   "value": 3,
+   "type": "Fragments"
   },
   "cowardly-fate": {
    "name": "Cowardly Fate",
-   "value": 1,
-   "type": "Fragments"
-  },
-  "deadly-fate": {
-   "name": "Deadly Fate",
-   "value": 1,
-   "type": "Fragments"
-  },
-  "kulemaks-invitation": {
-   "name": "Kulemak's Invitation",
-   "value": 1,
+   "value": 2,
    "type": "Fragments"
   },
   "victorious-fate": {
    "name": "Victorious Fate",
-   "value": 1.14,
-   "type": "Fragments"
-  },
-  "simulacrum": {
-   "name": "Simulacrum",
-   "value": 1.5,
+   "value": 2,
    "type": "Fragments"
   },
   "ancient-rib": {
    "name": "Ancient Rib",
-   "value": 4.75,
+   "value": 4.88,
+   "type": "Abyss"
+  },
+  "gnawed-jawbone": {
+   "name": "Gnawed Jawbone",
+   "value": 0.2565,
    "type": "Abyss"
   },
   "preserved-jawbone": {
    "name": "Preserved Jawbone",
-   "value": 0.125,
+   "value": 0.01908,
    "type": "Abyss"
   },
   "ancient-collarbone": {
    "name": "Ancient Collarbone",
-   "value": 4,
-   "type": "Abyss"
-  },
-  "ancient-jawbone": {
-   "name": "Ancient Jawbone",
-   "value": 4.33,
+   "value": 2,
    "type": "Abyss"
   },
   "preserved-cranium": {
    "name": "Preserved Cranium",
-   "value": 7.81,
+   "value": 6,
+   "type": "Abyss"
+  },
+  "gnawed-rib": {
+   "name": "Gnawed Rib",
+   "value": 0.05129,
    "type": "Abyss"
   },
   "preserved-collarbone": {
@@ -186,224 +196,119 @@
    "value": 1,
    "type": "Abyss"
   },
-  "essence-of-horror": {
-   "name": "Essence of Horror",
-   "value": 10,
+  "preserved-rib": {
+   "name": "Preserved Rib",
+   "value": 0.1,
+   "type": "Abyss"
+  },
+  "greater-essence-of-command": {
+   "name": "Greater Essence of Command",
+   "value": 0.2565,
    "type": "Essences"
   },
-  "greater-essence-of-ruin": {
-   "name": "Greater Essence of Ruin",
-   "value": 0.01627,
-   "type": "Essences"
-  },
-  "greater-essence-of-haste": {
-   "name": "Greater Essence of Haste",
-   "value": 0.3465,
-   "type": "Essences"
-  },
-  "lesser-essence-of-abrasion": {
-   "name": "Lesser Essence of Abrasion",
-   "value": 0.009299,
-   "type": "Essences"
-  },
-  "primate-idol": {
-   "name": "Primate Idol",
+  "greater-essence-of-opulence": {
+   "name": "Greater Essence of Opulence",
    "value": 0.5,
-   "type": "Idols"
+   "type": "Essences"
   },
-  "aldurs-legacy": {
-   "name": "Aldur's Legacy",
-   "value": 230,
-   "type": "Runes"
+  "perfect-essence-of-flames": {
+   "name": "Perfect Essence of Flames",
+   "value": 1,
+   "type": "Essences"
+  },
+  "perfect-essence-of-sorcery": {
+   "name": "Perfect Essence of Sorcery",
+   "value": 0.05129,
+   "type": "Essences"
+  },
+  "greater-essence-of-seeking": {
+   "name": "Greater Essence of Seeking",
+   "value": 0.05725,
+   "type": "Essences"
   },
   "astrids-creativity": {
    "name": "Astrid's Creativity",
-   "value": 15,
+   "value": 10,
    "type": "Runes"
   },
   "kolrs-hunt": {
    "name": "Kolr's Hunt",
-   "value": 2,
+   "value": 3,
    "type": "Runes"
   },
-  "masterwork-rune": {
-   "name": "Masterwork Rune",
-   "value": 1.5,
+  "greater-ward-rune": {
+   "name": "Greater Ward Rune",
+   "value": 0.02863,
    "type": "Runes"
   },
-  "serles-triumph": {
-   "name": "Serle's Triumph",
-   "value": 5,
+  "passion-of-aldur": {
+   "name": "Passion of Aldur",
+   "value": 0.2052,
    "type": "Runes"
   },
-  "greater-iron-rune": {
-   "name": "Greater Iron Rune",
-   "value": 0.05,
+  "rune-of-the-prism": {
+   "name": "Rune of the Prism",
+   "value": 0.01908,
    "type": "Runes"
   },
   "omen-of-abyssal-echoes": {
    "name": "Omen of Abyssal Echoes",
-   "value": 0.3465,
+   "value": 0.2,
    "type": "Ritual"
   },
-  "omen-of-dextral-annulment": {
-   "name": "Omen of Dextral Annulment",
-   "value": 16,
-   "type": "Ritual"
-  },
-  "omen-of-dextral-crystallisation": {
-   "name": "Omen of Dextral Crystallisation",
-   "value": 1,
+  "omen-of-chaotic-quantity": {
+   "name": "Omen of Chaotic Quantity",
+   "value": 0.1539,
    "type": "Ritual"
   },
   "omen-of-light": {
    "name": "Omen of Light",
-   "value": 4.77,
+   "value": 4.47,
    "type": "Ritual"
   },
-  "omen-of-sinistral-necromancy": {
-   "name": "Omen of Sinistral Necromancy",
-   "value": 0.1333,
+  "omen-of-sinistral-annulment": {
+   "name": "Omen of Sinistral Annulment",
+   "value": 14,
    "type": "Ritual"
   },
-  "omen-of-greater-exaltation": {
-   "name": "Omen of Greater Exaltation",
-   "value": 0.02325,
+  "omen-of-sinistral-crystallisation": {
+   "name": "Omen of Sinistral Crystallisation",
+   "value": 2,
    "type": "Ritual"
   },
-  "omen-of-amelioration": {
-   "name": "Omen of Amelioration",
-   "value": 1,
+  "omen-of-chaotic-effectiveness": {
+   "name": "Omen of Chaotic Effectiveness",
+   "value": 0.09542,
    "type": "Ritual"
   },
-  "omen-of-dextral-necromancy": {
-   "name": "Omen of Dextral Necromancy",
-   "value": 0.0279,
+  "omen-of-chaotic-rarity": {
+   "name": "Omen of Chaotic Rarity",
+   "value": 0.6667,
    "type": "Ritual"
   },
   "omen-of-resurgence": {
    "name": "Omen of Resurgence",
-   "value": 0.05812,
+   "value": 0.04771,
    "type": "Ritual"
   },
-  "omen-of-sanctification": {
-   "name": "Omen of Sanctification",
-   "value": 4,
+  "omen-of-reinforcements": {
+   "name": "Omen of Reinforcements",
+   "value": 5,
    "type": "Ritual"
   },
-  "omen-of-the-ancients": {
-   "name": "Omen of the Ancients",
-   "value": 0.1667,
-   "type": "Ritual"
-  },
-  "omen-of-the-blessed": {
-   "name": "Omen of the Blessed",
-   "value": 0.5,
-   "type": "Ritual"
-  },
-  "omen-of-the-liege": {
-   "name": "Omen of the Liege",
-   "value": 0.01,
-   "type": "Ritual"
-  },
-  "omen-of-whittling": {
-   "name": "Omen of Whittling",
-   "value": 7,
-   "type": "Ritual"
-  },
-  "omen-of-sinistral-exaltation": {
-   "name": "Omen of Sinistral Exaltation",
-   "value": 0.2079,
-   "type": "Ritual"
-  },
-  "omen-of-dextral-erasure": {
-   "name": "Omen of Dextral Erasure",
-   "value": 2,
-   "type": "Ritual"
-  },
-  "crackling-flux": {
-   "name": "Crackling Flux",
-   "value": 0.4158,
-   "type": "Expedition"
-  },
-  "expedition-logbook": {
-   "name": "Expedition Logbook",
-   "value": 0.1,
-   "type": "Expedition"
-  },
-  "uhtreds-saga": {
-   "name": "Uhtred's Saga",
-   "value": 4.89,
-   "type": "Expedition"
-  },
-  "ancient-concentrated-liquid-isolation": {
-   "name": "Ancient Concentrated Liquid Isolation",
+  "potent-liquid-ferocity": {
+   "name": "Potent Liquid Ferocity",
    "value": 3,
    "type": "Delirium"
   },
-  "ancient-potent-liquid-contempt": {
-   "name": "Ancient Potent Liquid Contempt",
-   "value": 6,
-   "type": "Delirium"
-  },
-  "ancient-potent-liquid-melancholy": {
-   "name": "Ancient Potent Liquid Melancholy",
-   "value": 1,
-   "type": "Delirium"
-  },
-  "concentrated-liquid-isolation": {
-   "name": "Concentrated Liquid Isolation",
-   "value": 4,
-   "type": "Delirium"
-  },
-  "concentrated-liquid-suffering": {
-   "name": "Concentrated Liquid Suffering",
+  "refined-carapace-catalyst": {
+   "name": "Refined Carapace Catalyst",
    "value": 2,
-   "type": "Delirium"
-  },
-  "potent-liquid-melancholy": {
-   "name": "Potent Liquid Melancholy",
-   "value": 1,
-   "type": "Delirium"
-  },
-  "potent-liquid-contempt": {
-   "name": "Potent Liquid Contempt",
-   "value": 2,
-   "type": "Delirium"
-  },
-  "adaptive-alloy": {
-   "name": "Adaptive Alloy",
-   "value": 2,
-   "type": "Verisium"
-  },
-  "sovereign-alloy": {
-   "name": "Sovereign Alloy",
-   "value": 1,
-   "type": "Verisium"
-  },
-  "swift-alloy": {
-   "name": "Swift Alloy",
-   "value": 0.1162,
-   "type": "Verisium"
-  },
-  "liquid-verisium": {
-   "name": "Liquid Verisium",
-   "value": 0.04,
-   "type": "Verisium"
-  },
-  "olroths-crest-of-the-sun": {
-   "name": "Olroth's Crest of the Sun",
-   "value": 1,
-   "type": "Verisium"
-  },
-  "the-runebinders-alloy": {
-   "name": "The Runebinder's Alloy",
-   "value": 1,
-   "type": "Verisium"
+   "type": "Breach"
   },
   "verisium": {
    "name": "Verisium",
-   "value": 0.0000155,
+   "value": 0.00001272,
    "type": "Verisium"
   }
  }
