@@ -2,58 +2,69 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Runes of Aldur",
- "fetchedAt": "2026-12-04T19:09:38.962Z",
- "baseCurrency": "divine",
+ "fetchedAt": "2026-12-05T01:50:58.864Z",
+ "baseCurrency": "exalted",
  "rates": {
-  "exalted": 120
+  "divine": 0.008333,
+  "chaos": 0.03333
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
   "divine": {
    "name": "Divine Orb",
-   "value": 1,
+   "value": 120,
+   "type": "Currency"
+  },
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 360,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 0.008333,
+   "value": 1,
    "type": "Currency"
   },
   "perfect-jewellers-orb": {
    "name": "Perfect Jeweller's Orb",
-   "value": 9,
+   "value": 1080,
    "type": "Currency"
   },
-  "vaal": {
-   "name": "Vaal Orb",
-   "value": 0.03333,
+  "greater-chaos-orb": {
+   "name": "Greater Chaos Orb",
+   "value": 60,
    "type": "Currency"
   },
-  "faded-crisis-fragment": {
-   "name": "Faded Crisis Fragment",
-   "value": 25,
-   "type": "Fragments"
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 30,
+   "type": "Currency"
   },
-  "kulemaks-invitation": {
-   "name": "Kulemak's Invitation",
-   "value": 10,
-   "type": "Fragments"
+  "greater-jewellers-orb": {
+   "name": "Greater Jeweller's Orb",
+   "value": 30,
+   "type": "Currency"
   },
   "ancient-crisis-fragment": {
    "name": "Ancient Crisis Fragment",
-   "value": 10,
+   "value": 1200,
    "type": "Fragments"
   },
   "weathered-crisis-fragment": {
    "name": "Weathered Crisis Fragment",
-   "value": 25,
+   "value": 2400,
    "type": "Fragments"
   },
-  "greater-essence-of-alacrity": {
-   "name": "Greater Essence of Alacrity",
-   "value": 1,
-   "type": "Essences"
+  "omen-of-light": {
+   "name": "Omen of Light",
+   "value": 1680,
+   "type": "Ritual"
+  },
+  "uhtreds-crest-of-the-chalice": {
+   "name": "Uhtred's Crest of the Chalice",
+   "value": 120,
+   "type": "Verisium"
   }
  }
 }
