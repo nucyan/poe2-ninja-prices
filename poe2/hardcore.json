@@ -2,54 +2,104 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Hardcore",
- "fetchedAt": "2026-12-08T02:07:22.214Z",
- "baseCurrency": "exalted",
+ "fetchedAt": "2026-12-08T13:18:52.874Z",
+ "baseCurrency": "divine",
  "rates": {
-  "divine": 0.005,
-  "chaos": 0.05
+  "exalted": 850,
+  "chaos": 9.77
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
   "chaos": {
    "name": "Chaos Orb",
-   "value": 20,
-   "type": "Currency"
-  },
-  "exalted": {
-   "name": "Exalted Orb",
-   "value": 1,
+   "value": 0.1024,
    "type": "Currency"
   },
   "divine": {
    "name": "Divine Orb",
-   "value": 200,
+   "value": 1,
    "type": "Currency"
   },
-  "perfect-exalted-orb": {
-   "name": "Perfect Exalted Orb",
-   "value": 600,
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 0.001176,
+   "type": "Currency"
+  },
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 0.746,
+   "type": "Currency"
+  },
+  "perfect-chaos-orb": {
+   "name": "Perfect Chaos Orb",
+   "value": 8,
    "type": "Currency"
   },
   "perfect-jewellers-orb": {
    "name": "Perfect Jeweller's Orb",
-   "value": 1000,
+   "value": 4.89,
    "type": "Currency"
   },
-  "greater-jewellers-orb": {
-   "name": "Greater Jeweller's Orb",
-   "value": 110,
+  "chance": {
+   "name": "Orb of Chance",
+   "value": 0.001176,
    "type": "Currency"
   },
-  "perfect-essence-of-electricity": {
-   "name": "Perfect Essence of Electricity",
-   "value": 20,
+  "vaal": {
+   "name": "Vaal Orb",
+   "value": 0.004706,
+   "type": "Currency"
+  },
+  "greater-essence-of-abrasion": {
+   "name": "Greater Essence of Abrasion",
+   "value": 1,
    "type": "Essences"
   },
-  "omen-of-refreshment": {
-   "name": "Omen of Refreshment",
+  "idol-of-ralakesh": {
+   "name": "Idol of Ralakesh",
+   "value": 0.2353,
+   "type": "Idols"
+  },
+  "an-audience-with-the-king": {
+   "name": "An Audience with the King",
+   "value": 1.02,
+   "type": "Ritual"
+  },
+  "omen-of-abyssal-echoes": {
+   "name": "Omen of Abyssal Echoes",
+   "value": 0.3333,
+   "type": "Ritual"
+  },
+  "omen-of-sinistral-erasure": {
+   "name": "Omen of Sinistral Erasure",
+   "value": 30,
+   "type": "Ritual"
+  },
+  "omen-of-whittling": {
+   "name": "Omen of Whittling",
    "value": 20,
    "type": "Ritual"
+  },
+  "omen-of-bartering": {
+   "name": "Omen of Bartering",
+   "value": 1,
+   "type": "Ritual"
+  },
+  "carapace-catalyst": {
+   "name": "Carapace Catalyst",
+   "value": 0.002353,
+   "type": "Breach"
+  },
+  "uul-netols-catalyst": {
+   "name": "Uul-Netol's Catalyst",
+   "value": 0.002941,
+   "type": "Breach"
+  },
+  "verisium": {
+   "name": "Verisium",
+   "value": 0.001001,
+   "type": "Verisium"
   }
  }
 }
