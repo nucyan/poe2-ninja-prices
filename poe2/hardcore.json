@@ -2,38 +2,54 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Hardcore",
- "fetchedAt": "2026-12-07T11:39:01.752Z",
- "baseCurrency": "divine",
+ "fetchedAt": "2026-12-08T02:07:22.214Z",
+ "baseCurrency": "exalted",
  "rates": {
-  "exalted": 100
+  "divine": 0.005,
+  "chaos": 0.05
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "divine": {
-   "name": "Divine Orb",
-   "value": 1,
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 20,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 0.01,
+   "value": 1,
    "type": "Currency"
   },
-  "regal": {
-   "name": "Regal Orb",
-   "value": 0.01235,
+  "divine": {
+   "name": "Divine Orb",
+   "value": 200,
    "type": "Currency"
   },
-  "bauble": {
-   "name": "Glassblower's Bauble",
-   "value": 0.01,
+  "perfect-exalted-orb": {
+   "name": "Perfect Exalted Orb",
+   "value": 600,
    "type": "Currency"
   },
   "perfect-jewellers-orb": {
    "name": "Perfect Jeweller's Orb",
-   "value": 1,
+   "value": 1000,
    "type": "Currency"
+  },
+  "greater-jewellers-orb": {
+   "name": "Greater Jeweller's Orb",
+   "value": 110,
+   "type": "Currency"
+  },
+  "perfect-essence-of-electricity": {
+   "name": "Perfect Essence of Electricity",
+   "value": 20,
+   "type": "Essences"
+  },
+  "omen-of-refreshment": {
+   "name": "Omen of Refreshment",
+   "value": 20,
+   "type": "Ritual"
   }
  }
 }
