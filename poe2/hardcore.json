@@ -2,28 +2,33 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Hardcore",
- "fetchedAt": "2026-12-09T00:46:01.759Z",
+ "fetchedAt": "2026-12-09T12:50:46.879Z",
  "baseCurrency": "divine",
  "rates": {
-  "exalted": 144,
-  "chaos": 7.67
+  "exalted": 322.5,
+  "chaos": 9.95
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "alch": {
-   "name": "Orb of Alchemy",
-   "value": 0.0007716,
+  "artificers": {
+   "name": "Artificer's Orb",
+   "value": 0.00155,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 0.006944,
+   "value": 0.003101,
    "type": "Currency"
   },
-  "architects-orb": {
-   "name": "Architect's Orb",
-   "value": 6.67,
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 0.1005,
+   "type": "Currency"
+  },
+  "alch": {
+   "name": "Orb of Alchemy",
+   "value": 0.05026,
    "type": "Currency"
   },
   "divine": {
@@ -31,70 +36,35 @@
    "value": 1,
    "type": "Currency"
   },
-  "artificers": {
-   "name": "Artificer's Orb",
-   "value": 0.003472,
-   "type": "Currency"
-  },
-  "chaos": {
-   "name": "Chaos Orb",
-   "value": 0.1304,
-   "type": "Currency"
-  },
-  "perfect-jewellers-orb": {
-   "name": "Perfect Jeweller's Orb",
-   "value": 5,
-   "type": "Currency"
-  },
-  "etcher": {
-   "name": "Arcanist's Etcher",
-   "value": 0.006366,
-   "type": "Currency"
-  },
-  "gcp": {
-   "name": "Gemcutter's Prism",
-   "value": 0.04167,
-   "type": "Currency"
-  },
-  "perfect-regal-orb": {
-   "name": "Perfect Regal Orb",
-   "value": 0.6667,
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 0.4,
    "type": "Currency"
   },
   "greater-jewellers-orb": {
    "name": "Greater Jeweller's Orb",
-   "value": 0.6522,
+   "value": 0.5026,
    "type": "Currency"
   },
-  "soul-core-of-opiloti": {
-   "name": "Soul Core of Opiloti",
-   "value": 0.1304,
+  "vaal": {
+   "name": "Vaal Orb",
+   "value": 0.0124,
+   "type": "Currency"
+  },
+  "scrap": {
+   "name": "Armourer's Scrap",
+   "value": 0.009302,
+   "type": "Currency"
+  },
+  "soul-core-of-quipolatl": {
+   "name": "Soul Core of Quipolatl",
+   "value": 1.12,
    "type": "SoulCores"
   },
-  "soul-core-of-azcapa": {
-   "name": "Soul Core of Azcapa",
-   "value": 1,
-   "type": "SoulCores"
-  },
-  "idol-of-yeena": {
-   "name": "Idol of Yeena",
-   "value": 5,
-   "type": "Idols"
-  },
-  "omen-of-abyssal-echoes": {
-   "name": "Omen of Abyssal Echoes",
-   "value": 0.3333,
-   "type": "Ritual"
-  },
-  "omen-of-dextral-annulment": {
-   "name": "Omen of Dextral Annulment",
-   "value": 6,
-   "type": "Ritual"
-  },
-  "omen-of-whittling": {
-   "name": "Omen of Whittling",
-   "value": 11,
-   "type": "Ritual"
+  "liquid-disgust": {
+   "name": "Liquid Disgust",
+   "value": 0.09225,
+   "type": "Delirium"
   }
  }
 }
