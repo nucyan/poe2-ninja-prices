@@ -2,10 +2,28 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-12T19:49:16.035Z",
- "baseCurrency": "divine",
- "rates": {},
+ "fetchedAt": "2026-12-13T08:38:44.755Z",
+ "baseCurrency": "chaos",
+ "rates": {
+  "exalted": 1
+ },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
- "items": {}
+ "items": {
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 1,
+   "type": "Currency"
+  },
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 1,
+   "type": "Currency"
+  },
+  "lesser-jewellers-orb": {
+   "name": "Lesser Jeweller's Orb",
+   "value": 1,
+   "type": "Currency"
+  }
+ }
 }
