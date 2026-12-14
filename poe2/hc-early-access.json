@@ -2,22 +2,22 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Early Access",
- "fetchedAt": "2026-12-13T08:38:44.755Z",
- "baseCurrency": "divine",
+ "fetchedAt": "2026-12-14T01:00:00.025Z",
+ "baseCurrency": "chaos",
  "rates": {
-  "exalted": 160
+  "divine": 0.1
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "divine": {
-   "name": "Divine Orb",
+  "chaos": {
+   "name": "Chaos Orb",
    "value": 1,
    "type": "Currency"
   },
-  "exalted": {
-   "name": "Exalted Orb",
-   "value": 0.00625,
+  "divine": {
+   "name": "Divine Orb",
+   "value": 10,
    "type": "Currency"
   }
  }
