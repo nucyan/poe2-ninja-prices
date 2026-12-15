@@ -2,10 +2,38 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-14T15:43:08.563Z",
- "baseCurrency": "divine",
- "rates": {},
+ "fetchedAt": "2026-12-15T12:43:12.460Z",
+ "baseCurrency": "chaos",
+ "rates": {
+  "exalted": 6
+ },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
- "items": {}
+ "items": {
+  "alch": {
+   "name": "Orb of Alchemy",
+   "value": 0.5,
+   "type": "Currency"
+  },
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 0.1667,
+   "type": "Currency"
+  },
+  "chaos": {
+   "name": "Chaos Orb",
+   "value": 1,
+   "type": "Currency"
+  },
+  "chance": {
+   "name": "Orb of Chance",
+   "value": 1,
+   "type": "Currency"
+  },
+  "gnawed-jawbone": {
+   "name": "Gnawed Jawbone",
+   "value": 0.1667,
+   "type": "Abyss"
+  }
+ }
 }
