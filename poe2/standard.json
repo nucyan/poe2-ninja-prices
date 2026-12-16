@@ -2,22 +2,23 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-15T12:43:12.460Z",
- "baseCurrency": "chaos",
+ "fetchedAt": "2026-12-16T06:36:04.770Z",
+ "baseCurrency": "exalted",
  "rates": {
-  "exalted": 6
+  "divine": 0.06667,
+  "chaos": 1
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "alch": {
-   "name": "Orb of Alchemy",
-   "value": 0.5,
+  "artificers": {
+   "name": "Artificer's Orb",
+   "value": 1,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 0.1667,
+   "value": 1,
    "type": "Currency"
   },
   "chaos": {
@@ -25,15 +26,30 @@
    "value": 1,
    "type": "Currency"
   },
-  "chance": {
-   "name": "Orb of Chance",
+  "scrap": {
+   "name": "Armourer's Scrap",
+   "value": 0.2,
+   "type": "Currency"
+  },
+  "divine": {
+   "name": "Divine Orb",
+   "value": 15,
+   "type": "Currency"
+  },
+  "lesser-jewellers-orb": {
+   "name": "Lesser Jeweller's Orb",
    "value": 1,
    "type": "Currency"
   },
-  "gnawed-jawbone": {
-   "name": "Gnawed Jawbone",
-   "value": 0.1667,
-   "type": "Abyss"
+  "regal": {
+   "name": "Regal Orb",
+   "value": 1,
+   "type": "Currency"
+  },
+  "gcp": {
+   "name": "Gemcutter's Prism",
+   "value": 3.67,
+   "type": "Currency"
   }
  }
 }
