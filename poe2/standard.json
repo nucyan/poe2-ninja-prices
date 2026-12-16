@@ -2,53 +2,52 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-16T06:36:04.770Z",
- "baseCurrency": "exalted",
+ "fetchedAt": "2026-12-16T17:59:39.093Z",
+ "baseCurrency": "divine",
  "rates": {
-  "divine": 0.06667,
-  "chaos": 1
+  "exalted": 24.12
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
   "artificers": {
    "name": "Artificer's Orb",
-   "value": 1,
+   "value": 0.02073,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 1,
-   "type": "Currency"
-  },
-  "chaos": {
-   "name": "Chaos Orb",
-   "value": 1,
-   "type": "Currency"
-  },
-  "scrap": {
-   "name": "Armourer's Scrap",
-   "value": 0.2,
+   "value": 0.04145,
    "type": "Currency"
   },
   "divine": {
    "name": "Divine Orb",
-   "value": 15,
+   "value": 1,
    "type": "Currency"
   },
-  "lesser-jewellers-orb": {
-   "name": "Lesser Jeweller's Orb",
-   "value": 1,
+  "aug": {
+   "name": "Orb of Augmentation",
+   "value": 0.001658,
    "type": "Currency"
   },
   "regal": {
    "name": "Regal Orb",
-   "value": 1,
+   "value": 0.01658,
    "type": "Currency"
   },
   "gcp": {
    "name": "Gemcutter's Prism",
-   "value": 3.67,
+   "value": 0.04145,
+   "type": "Currency"
+  },
+  "greater-jewellers-orb": {
+   "name": "Greater Jeweller's Orb",
+   "value": 0.1762,
+   "type": "Currency"
+  },
+  "whetstone": {
+   "name": "Blacksmith's Whetstone",
+   "value": 0.04145,
    "type": "Currency"
   }
  }
