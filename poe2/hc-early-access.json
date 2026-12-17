@@ -2,10 +2,38 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "HC Early Access",
- "fetchedAt": "2026-12-16T17:59:39.093Z",
+ "fetchedAt": "2026-12-17T00:10:01.382Z",
  "baseCurrency": "divine",
- "rates": {},
+ "rates": {
+  "exalted": 81
+ },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
- "items": {}
+ "items": {
+  "divine": {
+   "name": "Divine Orb",
+   "value": 1,
+   "type": "Currency"
+  },
+  "exalted": {
+   "name": "Exalted Orb",
+   "value": 0.01235,
+   "type": "Currency"
+  },
+  "vaal": {
+   "name": "Vaal Orb",
+   "value": 0.4938,
+   "type": "Currency"
+  },
+  "omen-of-dextral-crystallisation": {
+   "name": "Omen of Dextral Crystallisation",
+   "value": 1,
+   "type": "Ritual"
+  },
+  "verisium": {
+   "name": "Verisium",
+   "value": 0.001001,
+   "type": "Verisium"
+  }
+ }
 }
