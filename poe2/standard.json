@@ -2,68 +2,68 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-18T09:42:23.326Z",
- "baseCurrency": "chaos",
+ "fetchedAt": "2026-12-18T16:17:08.220Z",
+ "baseCurrency": "divine",
  "rates": {
-  "exalted": 0.8889
+  "exalted": 24.75
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
-  "alch": {
-   "name": "Orb of Alchemy",
-   "value": 2.25,
+  "annul": {
+   "name": "Orb of Annulment",
+   "value": 0.08081,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
-   "value": 1.12,
+   "value": 0.0404,
    "type": "Currency"
   },
-  "artificers": {
-   "name": "Artificer's Orb",
-   "value": 0.9,
-   "type": "Currency"
-  },
-  "chaos": {
-   "name": "Chaos Orb",
+  "divine": {
+   "name": "Divine Orb",
    "value": 1,
+   "type": "Currency"
+  },
+  "chance": {
+   "name": "Orb of Chance",
+   "value": 1,
+   "type": "Currency"
+  },
+  "aug": {
+   "name": "Orb of Augmentation",
+   "value": 0.002956,
+   "type": "Currency"
+  },
+  "bauble": {
+   "name": "Glassblower's Bauble",
+   "value": 0.0404,
    "type": "Currency"
   },
   "lesser-jewellers-orb": {
    "name": "Lesser Jeweller's Orb",
-   "value": 0.5625,
+   "value": 0.0404,
    "type": "Currency"
   },
   "regal": {
    "name": "Regal Orb",
-   "value": 0.5625,
+   "value": 0.01347,
    "type": "Currency"
   },
-  "greater-jewellers-orb": {
-   "name": "Greater Jeweller's Orb",
-   "value": 6.75,
+  "scrap": {
+   "name": "Armourer's Scrap",
+   "value": 0.01616,
    "type": "Currency"
   },
-  "whetstone": {
-   "name": "Blacksmith's Whetstone",
-   "value": 0.5625,
+  "gcp": {
+   "name": "Gemcutter's Prism",
+   "value": 0.06061,
    "type": "Currency"
   },
   "gnawed-jawbone": {
    "name": "Gnawed Jawbone",
-   "value": 1.12,
+   "value": 0.0404,
    "type": "Abyss"
-  },
-  "soul-core-of-citaqualotl": {
-   "name": "Soul Core of Citaqualotl",
-   "value": 11.25,
-   "type": "SoulCores"
-  },
-  "medveds-crest-of-the-circle": {
-   "name": "Medved's Crest of the Circle",
-   "value": 2.25,
-   "type": "Verisium"
   }
  }
 }
