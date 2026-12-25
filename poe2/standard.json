@@ -2,23 +2,33 @@
  "format": "poe2-ninja-prices",
  "formatVersion": 1,
  "league": "Standard",
- "fetchedAt": "2026-12-25T06:10:07.716Z",
+ "fetchedAt": "2026-12-25T13:54:57.486Z",
  "baseCurrency": "exalted",
  "rates": {
-  "divine": 0.04573,
-  "chaos": 0.2033
+  "divine": 0.04266,
+  "chaos": 0.2441
  },
  "source": "https://poe.ninja/poe2/economy",
  "failed": [],
  "items": {
   "annul": {
    "name": "Orb of Annulment",
-   "value": 22.7,
+   "value": 1,
    "type": "Currency"
   },
   "exalted": {
    "name": "Exalted Orb",
    "value": 1,
+   "type": "Currency"
+  },
+  "architects-orb": {
+   "name": "Architect's Orb",
+   "value": 23.44,
+   "type": "Currency"
+  },
+  "divine": {
+   "name": "Divine Orb",
+   "value": 23.44,
    "type": "Currency"
   },
   "artificers": {
@@ -28,148 +38,158 @@
   },
   "chaos": {
    "name": "Chaos Orb",
-   "value": 5.12,
-   "type": "Currency"
-  },
-  "chance": {
-   "name": "Orb of Chance",
-   "value": 4.42,
-   "type": "Currency"
-  },
-  "divine": {
-   "name": "Divine Orb",
-   "value": 22.7,
-   "type": "Currency"
-  },
-  "lesser-jewellers-orb": {
-   "name": "Lesser Jeweller's Orb",
-   "value": 0.2364,
-   "type": "Currency"
-  },
-  "alch": {
-   "name": "Orb of Alchemy",
-   "value": 2.84,
+   "value": 4.1,
    "type": "Currency"
   },
   "aug": {
    "name": "Orb of Augmentation",
-   "value": 0.02,
+   "value": 0.1024,
+   "type": "Currency"
+  },
+  "chance": {
+   "name": "Orb of Chance",
+   "value": 2.88,
+   "type": "Currency"
+  },
+  "etcher": {
+   "name": "Arcanist's Etcher",
+   "value": 1.37,
+   "type": "Currency"
+  },
+  "lesser-jewellers-orb": {
+   "name": "Lesser Jeweller's Orb",
+   "value": 0.6828,
    "type": "Currency"
   },
   "perfect-jewellers-orb": {
    "name": "Perfect Jeweller's Orb",
-   "value": 230,
+   "value": 40,
    "type": "Currency"
   },
-  "regal": {
-   "name": "Regal Orb",
-   "value": 0.3214,
+  "bauble": {
+   "name": "Glassblower's Bauble",
+   "value": 0.25,
+   "type": "Currency"
+  },
+  "perfect-regal-orb": {
+   "name": "Perfect Regal Orb",
+   "value": 20,
    "type": "Currency"
   },
   "scrap": {
    "name": "Armourer's Scrap",
-   "value": 0.3333,
+   "value": 1.88,
    "type": "Currency"
   },
   "gcp": {
    "name": "Gemcutter's Prism",
-   "value": 1.27,
+   "value": 4,
+   "type": "Currency"
+  },
+  "greater-exalted-orb": {
+   "name": "Greater Exalted Orb",
+   "value": 20,
    "type": "Currency"
   },
   "greater-jewellers-orb": {
    "name": "Greater Jeweller's Orb",
-   "value": 7.64,
+   "value": 10,
    "type": "Currency"
   },
   "vaal": {
    "name": "Vaal Orb",
-   "value": 3.24,
+   "value": 1.82,
    "type": "Currency"
   },
   "whetstone": {
    "name": "Blacksmith's Whetstone",
-   "value": 0.9767,
+   "value": 1,
    "type": "Currency"
+  },
+  "gnawed-jawbone": {
+   "name": "Gnawed Jawbone",
+   "value": 4.1,
+   "type": "Abyss"
+  },
+  "gnawed-collarbone": {
+   "name": "Gnawed Collarbone",
+   "value": 2,
+   "type": "Abyss"
   },
   "preserved-jawbone": {
    "name": "Preserved Jawbone",
    "value": 5,
    "type": "Abyss"
   },
+  "greater-essence-of-ruin": {
+   "name": "Greater Essence of Ruin",
+   "value": 4,
+   "type": "Essences"
+  },
+  "greater-essence-of-insulation": {
+   "name": "Greater Essence of Insulation",
+   "value": 1,
+   "type": "Essences"
+  },
+  "lesser-essence-of-insulation": {
+   "name": "Lesser Essence of Insulation",
+   "value": 1,
+   "type": "Essences"
+  },
   "soul-core-of-tacati": {
    "name": "Soul Core of Tacati",
-   "value": 17.5,
+   "value": 15,
    "type": "SoulCores"
   },
-  "soul-core-of-opiloti": {
-   "name": "Soul Core of Opiloti",
-   "value": 2,
-   "type": "SoulCores"
+  "body-rune": {
+   "name": "Body Rune",
+   "value": 3,
+   "type": "Runes"
   },
-  "cat-idol": {
-   "name": "Cat Idol",
-   "value": 21.87,
-   "type": "Idols"
-  },
-  "snake-idol": {
-   "name": "Snake Idol",
-   "value": 5,
-   "type": "Idols"
+  "masterwork-rune": {
+   "name": "Masterwork Rune",
+   "value": 70.33,
+   "type": "Runes"
   },
   "greater-desert-rune": {
    "name": "Greater Desert Rune",
    "value": 1,
    "type": "Runes"
   },
-  "greater-iron-rune": {
-   "name": "Greater Iron Rune",
+  "iron-rune": {
+   "name": "Iron Rune",
    "value": 1,
    "type": "Runes"
   },
-  "greater-rebirth-rune": {
-   "name": "Greater Rebirth Rune",
-   "value": 0.2,
+  "greater-iron-rune": {
+   "name": "Greater Iron Rune",
+   "value": 1.25,
+   "type": "Runes"
+  },
+  "greater-stone-rune": {
+   "name": "Greater Stone Rune",
+   "value": 2,
    "type": "Runes"
   },
   "greater-storm-rune": {
    "name": "Greater Storm Rune",
-   "value": 1,
+   "value": 1.5,
    "type": "Runes"
   },
-  "lesser-glacial-rune": {
-   "name": "Lesser Glacial Rune",
-   "value": 2.5,
+  "hedgewitch-assandras-rune-of-wisdom": {
+   "name": "Hedgewitch Assandra's Rune of Wisdom",
+   "value": 100,
    "type": "Runes"
   },
-  "omen-of-sinistral-necromancy": {
-   "name": "Omen of Sinistral Necromancy",
-   "value": 3,
+  "omen-of-abyssal-echoes": {
+   "name": "Omen of Abyssal Echoes",
+   "value": 46.89,
    "type": "Ritual"
   },
-  "omen-of-light": {
-   "name": "Omen of Light",
+  "omen-of-dextral-necromancy": {
+   "name": "Omen of Dextral Necromancy",
    "value": 10,
    "type": "Ritual"
-  },
-  "diluted-liquid-ire": {
-   "name": "Diluted Liquid Ire",
-   "value": 10,
-   "type": "Delirium"
-  },
-  "liquid-envy": {
-   "name": "Liquid Envy",
-   "value": 30,
-   "type": "Delirium"
-  },
-  "verisium": {
-   "name": "Verisium",
-   "value": 0.01493,
-   "type": "Verisium"
-  },
-  "voranas-crest-of-the-scythe": {
-   "name": "Vorana's Crest of the Scythe",
-   "value": 10,
-   "type": "Verisium"
   }
  }
 }
